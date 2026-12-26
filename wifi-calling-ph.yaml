@@ -1,0 +1,11 @@
+# ============================================================
+# 🇵🇭 PH - Philippines Wi-Fi Calling Rules (3)
+# ============================================================
+payload:
+  - DOMAIN-SUFFIX,epdg.epc.mnc066.mcc515.pub.3gppnetwork.org
+  - DOMAIN-SUFFIX,weconnect.globe.com.ph
+  - DOMAIN-SUFFIX,epdg.epc.mnc003.mcc515.pub.3gppnetwork.org
+  - IP-CIDR,110.54.220.2/32,no-resolve
+  - IP-CIDR,131.226.73.137/32,no-resolve
+  - IP-CIDR,203.87.172.0/24,no-resolve
+  - IP-CIDR,121.54.55.0/24,no-resolve
